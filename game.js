@@ -31,229 +31,59 @@
 })();
 
 // ==========================================
-// 1. QUESTIONS DATABASE (PURE DATA)
+// 1. QUESTIONS DATABASE (25 QUESTIONS IN FIXED ORDER)
 // ==========================================
 const QUESTIONS_DATABASE = {
   firstDew: [
-    { id: "d1", mechanic: "NATURAL", text: "What’s the most dramatic change you’ve ever made to your appearance on impulse?" },
-    { id: "d2", specialMechanic: "WHO SAID THAT", text: "What’s a secret ambition you had as a teenager that makes you cringe and laugh about it now?" },
-    { id: "d3", mechanic: "NATURAL", text: "What’s an achievement or compliment you downplayed as 'no big deal' in public, but immediately ran home to celebrate or stare at in the mirror?" },
-    { id: "d4", specialMechanic: "MOST LIKELY TO", text: "Who here seems like they’d have the most eclectic or unexpected playlist on their phone?" },
-    { id: "d5", mechanic: "NATURAL", text: "What’s a skill you insisted was 'super easy' to do, and then humbled yourself instantly the moment you actually tried it?" },
-    { id: "d6", mechanic: "NATURAL", text: "What’s one comfort food or drink that instantly makes any bad day better?" },
-    { id: "d7", mechanic: "NATURAL", text: "What’s a simple pleasure in life that you think people don’t appreciate enough?" },
-    { id: "d8", specialMechanic: "WHO SAID THAT", text: "What’s a passion or interest you have that usually surprises people when they find out?" },
-    { id: "d9", mechanic: "NATURAL", text: "What’s something you swore you hated, ended up secretly loving, but kept pretending to hate just so your ego wouldn't have to admit defeat?" },
-    { id: "d10", specialMechanic: "MOST LIKELY TO", text: "Who here is most likely to be trusted with picking everyone else's outfits for a whole day?" },
-    { id: "d11", mechanic: "NATURAL", text: "What is a random talent or micro-skill you possess that will never look impressive on a resume, but you’re still oddly proud of?" },
-    { id: "d12", specialMechanic: "WHO SAID THAT", text: "What’s an unwritten rule in your head that you judge people for breaking, even though you know you never told them the rule?" },
-    { id: "d13", specialMechanic: "WHO SAID THAT", text: "What’s a little thing you’re surprisingly picky about?" },
-    { id: "d14", specialMechanic: "PREDICT", text: "What assumption do you think people would make about this person based on their resting face or style — and get completely wrong?" },
-    { id: "d15", mechanic: "NATURAL", text: "What is a completely harmless, childish thing you still do when nobody is around simply because it brings you joy?" },
-    { id: "d16", mechanic: "NATURAL", text: "What’s an oddly specific scenario you run in your head while listening to music with headphones on?" },
-    { id: "d17", mechanic: "NATURAL", text: "What’s a trend or aesthetic that everyone seems to love, but secretly gives you an immediate 'ick'?" },
-    { id: "d18", mechanic: "NATURAL", text: "What’s the clearest sign that you’ve hit your social battery limit and are about to mentally check out?" },
-    { id: "d19", specialMechanic: "PREDICT", text: "What do you think is this person’s absolute go-to excuse when they just want to cancel plans and stay home?" },
-    { id: "d20", mechanic: "NATURAL", text: "In a social setting, what is a subtle sign that shows you’re having a genuinely good time, even if you’re being quiet?" }
+    { id: "d1", mechanic: "NATURAL", text: "What’s one comfort food or drink that instantly makes any bad day better?" },
+    { id: "d2", mechanic: "NATURAL", text: "What’s a trend or aesthetic that everyone seems to love, but secretly gives you an immediate 'ick'?" },
+    { id: "d3", mechanic: "NATURAL", text: "What’s the most dramatic change you’ve ever made to your appearance on impulse?" },
+    { id: "d4", mechanic: "NATURAL", text: "What’s a simple pleasure in life that you think people don’t appreciate enough?" },
+    { id: "d5", specialMechanic: "WHO SAID THAT", text: "What’s a secret ambition you had as a teenager that makes you cringe and laugh about it now?" }
   ],
   sunnyPaths: [
-    { id: "s1", mechanic: "NATURAL", text: "What’s a small mistake you made that ended up leading to something unexpectedly good?" },
+    { id: "s1", mechanic: "NATURAL", text: "What’s a time you misjudged a situation or person at first, only to be proven wrong?" },
     { id: "s2", mechanic: "NATURAL", text: "What’s a time you pretended to be an expert on something you knew zero about, and then someone called your bluff in front of everyone?" },
-    { id: "s3", mechanic: "NATURAL", text: "What’s the story behind a random scar, item, or photo you have that always makes you laugh when you tell it?" },
-    { id: "s4", specialMechanic: "WHO SAID THAT", text: "What’s an unhinged phase or obsession you went through as a teenager that your friends should have roasted you much harder for?" },
-    { id: "s5", mechanic: "NATURAL", text: "What’s a time you misjudged a situation or person at first, only to be proven wrong?" },
-    { id: "s6", mechanic: "NATURAL", text: "What’s a time you completely misinterpreted a situation and showed up grossly overdressed, underdressed, or with totally the wrong vibe?" },
-    { id: "s7", mechanic: "NATURAL", text: "What’s a time you tried to impress someone and failed in the most spectacular, unforgettable way?" },
-    { id: "s8", mechanic: "NATURAL", text: "What’s a time you got in massive trouble at school for something that was entirely an accident or misunderstanding?" },
-    { id: "s9", mechanic: "NATURAL", text: "What’s a family gathering or holiday that completely spiraled out of control because two relatives couldn't hold their tongue?" },
-    { id: "s10", mechanic: "NATURAL", text: "What’s a terrible idea your group of friends agreed on that someone warned you about, but you did anyway with disastrous results?" },
-    { id: "s11", mechanic: "NATURAL", text: "What’s a time you agreed to hang out or go somewhere purely out of politeness, and it actually turned out to be an amazing time?" },
-    { id: "s12", mechanic: "NATURAL", text: "What is a dumb prank you played on a sibling or family member that went way too far and turned into an accidental crisis?" },
-    { id: "s13", specialMechanic: "WHO SAID THAT", text: "What’s the dumbest physical challenge or dare you attempted completely alone that left you trapped, stuck, or mildly injured?" },
-    { id: "s14", specialMechanic: "WHO SAID THAT", text: "What’s a risky text or message you sent and immediately regretted the second you hit send?" },
-    { id: "s15", mechanic: "NATURAL", text: "What’s a time a friend stepped up for you without you having to ask, simply because they knew you were struggling?" },
-    { id: "s16", mechanic: "NATURAL", text: "What’s a time you met someone’s friends or family and managed to make a completely chaotic first impression?" },
-    { id: "s17", specialMechanic: "WHO SAID THAT", text: "What’s a time you tried to subtly sneak out of an awkward event or room, and made the loudest, most chaotic exit possible?" },
-    { id: "s18", mechanic: "NATURAL", text: "What’s a time you covered for a sibling/friend or took the blame for them simply because you knew they couldn't handle the consequences?" },
-    { id: "s19", mechanic: "NATURAL", text: "What’s a time you accidentally spoiled a surprise party, gift, or secret way before you were supposed to?" },
-    { id: "s20", mechanic: "NATURAL", text: "What’s a time you dropped everything and showed up in the middle of the night just to comfort someone?" }
+    { id: "s3", mechanic: "NATURAL", text: "What’s a time you tried to impress someone and failed in the most spectacular, unforgettable way?" },
+    { id: "s4", mechanic: "NATURAL", text: "What’s a time you met someone’s friends or family and managed to make a completely chaotic first impression?" },
+    { id: "s5", mechanic: "NATURAL", text: "What’s a time a friend stepped up for you without you having to ask, simply because they knew you were struggling?" }
   ],
   gentleBreeze: [
     { id: "g1", mechanic: "NATURAL", text: "What’s a skill you admire in others that you wish came more naturally to you?" },
-    { id: "g2", mechanic: "NATURAL", text: "What is a privilege or advantage you have in life that you constantly remind yourself never to take for granted?" },
-    { id: "g3", mechanic: "NATURAL", text: "What’s a boundary or rule you set for yourself that significantly improved your peace of mind?" },
-    { id: "g4", mechanic: "NATURAL", text: "What’s a social role you often find yourself falling into ( listener, peacemaker,...etc) even when you don't feel like it?" },
-    { id: "g5", mechanic: "NATURAL", text: "When you look at who you are becoming, what is a trait you caught yourself inheriting from people around you that you are actively trying to prune away?" },
-    { id: "g6", specialMechanic: "WHO SAID THAT", text: "What’s something you’re more sensitive to than people might expect?" },
-    { id: "g7", mechanic: "NATURAL", text: "What is a boundary you hold that protects your peace, but cost you being labeled as 'difficult' or 'stubborn' by others?" },
-    { id: "g8", mechanic: "NATURAL", text: "What is a tiny behavior that instantly earns your deepest respect?" },
-    { id: "g9", mechanic: "NATURAL", text: "How do you usually handle growing apart from a close friend: do you address the distance directly, or let it fade quietly?" },
-    { id: "g10", specialMechanic: "WHO SAID THAT", text: "What’s something people do with good intentions that actually makes you feel awkward or uncomfortable?" },
-    { id: "g11", mechanic: "NATURAL", text: "If someone wanted to make you feel genuinely cared for after a long week, what tiny gesture would hit the hardest?" },
-    { id: "g12", mechanic: "NATURAL", text: "Looking back at who you were a few years ago, what’s one mindset or habit you’re genuinely proud to have outgrown?" },
-    { id: "g13", specialMechanic: "MOST LIKELY TO", text: "Who here seems like the best person to go to when you need to sort through confusing, messy feelings without being judged?" },
-    { id: "g14", specialMechanic: "WHO SAID THAT", text: "What is something totally ordinary that people do in public that makes you quietly think, 'We cannot be friends'?" },
-    { id: "g15", mechanic: "NATURAL", text: "What’s something you deeply value in a connection with someone, but rarely ask for out loud?" },
-    { id: "g16", mechanic: "NATURAL", text: "What is a belief about love or loyalty that you formed from watching what not to do?" },
-    { id: "g17", mechanic: "NATURAL", text: "What is a compliment someone gave you years ago about your character that quietly shaped how you see yourself today?" },
-    { id: "g18", mechanic: "NATURAL", text: "What is a line you refused to cross to win an argument, because winning dirty felt worse than losing with integrity?" },
-    { id: "g19", mechanic: "NATURAL", text: "If you could watch yourself through someone else’s eyes for one ordinary day, whose perspective would you choose?" },
-    { id: "g20", mechanic: "NATURAL", text: "What is a painful criticism someone gave you that you hated hearing at the time, but now respect them forever for being honest enough to say?" }
+    { id: "g2", mechanic: "NATURAL", text: "What’s a boundary or rule you set for yourself that significantly improved your peace of mind?" },
+    { id: "g3", mechanic: "NATURAL", text: "Looking back at who you were a few years ago, what’s one mindset or habit you’re genuinely proud to have outgrown?" },
+    { id: "g4", specialMechanic: "MOST LIKELY TO", text: "Who here seems like the best person to go to when you need to sort through confusing, messy feelings without being judged?" },
+    { id: "g5", mechanic: "NATURAL", text: "What is a compliment someone gave you years ago about your character that quietly shaped how you see yourself today?" }
   ],
   sproutingIdeas: [
-    { id: "sp1", mechanic: "NATURAL", text: "If a strange library contained an infinite book with every decision you almost made and the parallel life that followed, which single crossroad would you be terrified, yet desperate to read about?" },
-    { id: "sp2", mechanic: "NATURAL", text: "If you could give every person in the world one shared piece of understanding overnight, what would it be?" },
-    { id: "sp3", mechanic: "NATURAL", text: "Who is a character from a book, movie, or story whose philosophy on life you quietly admire?" },
-    { id: "sp4", specialMechanic: "PREDICT", text: "If this person’s conscience could sit beside them all day, what habit do you think it would constantly nag them about?" },
-    { id: "sp5", specialMechanic: "PREDICT", text: "If you had to guess what takes up the biggest percentage of this person’s thoughts each day, what would you say?" },
-    { id: "sp6", mechanic: "NATURAL", text: "What’s a concept or idea you’ve learned recently that totally shifted how you view daily interactions?" },
-    { id: "sp7", specialMechanic: "PREDICT", text: "If this person were guaranteed absolute success at one completely wild or risky venture, what do you think they’d try tomorrow?" },
-    { id: "sp8", specialMechanic: "WHO SAID THAT", text: "What’s something you became weirdly curious about once and ended up knowing far too much about?" },
-    { id: "sp9", mechanic: "NATURAL", text: "If you could run one experiment on society just to see what would happen, what would you test?" },
-    { id: "sp10", mechanic: "NATURAL", text: "What’s something about human behavior that you’ve always found a little strange or fascinating?" },
-    { id: "sp11", mechanic: "NATURAL", text: "What is an illusion about adulthood that you watched everyone around you fall for, which you actively chose to opt out of?" },
-    { id: "sp12", mechanic: "NATURAL", text: "What is a minor technological convenience we use every single day that you secretly suspect is quietly making human beings dumber or weaker?" },
-    { id: "sp13", specialMechanic: "PREDICT", text: "What’s one topic or debate where you think they’d refuse to change their mind, no matter how good the counter-argument is?" },
-    { id: "sp14", mechanic: "NATURAL", text: "What makes a conversation instantly interesting to you?" },
-    { id: "sp15", mechanic: "NATURAL", text: "If you could spend one day seeing the honest, unfiltered reality of any industry or job, which one would you pick?" },
-    { id: "sp16", mechanic: "NATURAL", text: "What’s a conspiracy theory or urban myth that you don't actually believe, but secretly wish was true because it's fun?" },
-    { id: "sp17", mechanic: "NATURAL", text: "What’s a subtle sign you pick up on that immediately tells you someone is genuinely intelligent, beyond just having high grades or knowledge?" },
-    { id: "sp18", specialMechanic: "MOST LIKELY TO", text: "Who here gives off the vibe that they have a secret, hyper-organized system on their laptop or phone?" },
-    { id: "sp19", specialMechanic: "WHO SAID THAT", text: "What’s a debate or topic where you genuinely see both sides so clearly that you can never pick one?" },
-    { id: "sp20", specialMechanic: "MOST LIKELY TO", text: "Who here seems like they have the most unconventional, outside-the-box perspective on everyday situations?" }
+    { id: "sp1", mechanic: "NATURAL", text: "If you could run one experiment on society just to see what would happen, what would you test?" },
+    { id: "sp2", mechanic: "NATURAL", text: "What’s something about human behavior that you’ve always found a little strange or fascinating?" },
+    { id: "sp3", mechanic: "NATURAL", text: "What makes a conversation instantly interesting to you?" },
+    { id: "sp4", mechanic: "NATURAL", text: "What’s a subtle sign you pick up on that immediately tells you someone is genuinely intelligent, beyond just having high grades or knowledge?" },
+    { id: "sp5", specialMechanic: "MOST LIKELY TO", text: "Who here seems like they have the most unconventional, outside-the-box perspective on everyday situations?" }
   ],
   fullBloom: [
-    { id: "b1", mechanic: "NATURAL", text: "If you had to trade lives with someone in this room for a week, whose life would bring the most fun and surprises?" },
-    { id: "b2", mechanic: "NATURAL", text: "What’s a time your gut feeling told you 'something is off here', and your crazy detective instinct turned out to be 100% spot on?" },
-    { id: "b3", mechanic: "NATURAL", text: "What is a genuine compliment you secretly wanted to give someone in this circle tonight?" },
-    { id: "b4", specialMechanic: "PREDICT", text: "If this person’s closest friends created a funny custom award for them, what do you think it would be for?" },
-    { id: "b5", specialMechanic: "MOST LIKELY TO", text: "Who here do you think is most likely to make a bold, spontaneous decision on a random Tuesday?" },
-    { id: "b6", mechanic: "NATURAL", text: "What’s the most ridiculous thing you could imagine becoming famous for?" },
-    { id: "b7", specialMechanic: "PREDICT", text: "If someone wanted to bribe this person into doing them a favor, what non-monetary thing do you think would instantly seal the deal?" },
-    { id: "b8", specialMechanic: "PREDICT", text: "If this person were forced to enter a reality TV competition, which specific show do you think they’d actually have a chance of winning?" },
-    { id: "b9", specialMechanic: "PREDICT", text: "If this person’s personality came with a warning label, what do you think it would say?" },
-    { id: "b10", mechanic: "NATURAL", text: "What is a small, quiet moment in your daily routine that you look forward to more than almost anything else?" },
-    { id: "b11", mechanic: "NATURAL", text: "If you could add a subtle background sound effect to your life that plays whenever you walk into a room, what would it sound like?" },
-    { id: "b12", mechanic: "NATURAL", text: "What’s a snack combination you love that you know for a fact everyone else would find completely unhinged?" },
-    { id: "b13", mechanic: "NATURAL", text: "What is a physical place you visited once that felt weirdly like 'home' the second you stepped into it?" },
-    { id: "b14", mechanic: "NATURAL", text: "What is a signature quirk or habit you picked up from a friend years ago that accidentally became part of your permanent personality?" },
-    { id: "b15", specialMechanic: "MOST LIKELY TO", text: "Who here looks like they would accidentally become best friends with the villain in a movie just by listening to their side of the story?" },
-    { id: "b16", mechanic: "NATURAL", text: "What’s something silly or childish that never fails to make you smile or laugh?" },
-    { id: "b17", mechanic: "NATURAL", text: "What’s a completely unhinged rumor you could start about yourself that would somehow sound believable to people who know you?" },
-    { id: "b18", mechanic: "NATURAL", text: "If you had a completely free Sunday with zero obligations and nowhere to be, what does your ideal schedule actually look like?" },
-    { id: "b19", specialMechanic: "MOST LIKELY TO", text: "Who here looks like they could talk their way out of a speeding ticket with nothing but charm and chaotic energy?" },
-    { id: "b20", specialMechanic: "MOST LIKELY TO", text: "Who here is most likely to disappear for a year and come back with a completely different life?" }
+    { id: "b4", mechanic: "NATURAL", text: "What’s a snack combination you love that you know for a fact everyone else would find completely unhinged?" },
+    { id: "b2", specialMechanic: "PREDICT", text: "If this person had to plan a cozy evening for a friend, what do you think they'd include?" },
+    { id: "b5", mechanic: "NATURAL", text: "What’s a completely unhinged rumor you could start about yourself that would somehow sound believable to people who know you?" },
+    { id: "b1", specialMechanic: "PREDICT", text: "If this person opened a little café, what kind of atmosphere do you think it would have?" },
+    { id: "b3", mechanic: "NATURAL", text: "What is a genuine compliment you secretly wanted to give someone in this circle tonight?" }
   ]
 };
 
-const CARD_TAGS = {
-  d2: ["cringe_teenage_phase"],
-  d5: ["ego_humbling_moments"],
-  d6: ["simple_comforts"],
-  d7: ["simple_comforts"],
-  d8: ["surprising_passions"],
-  d9: ["surprising_passions"],
-  d12: ["petty_judgments"],
-  d13: ["petty_judgments"],
-  d14: ["social_subtle_signs"],
-  d15: ["childish_joy_habits"],
-  d18: ["social_battery_drain"],
-  d19: ["social_battery_drain"],
-  d20: ["social_subtle_signs"],
-  s2: ["embarrassing_impression_fails", "ego_humbling_moments"],
-  s4: ["cringe_teenage_phase"],
-  s6: ["chaotic_social_appearance"],
-  s7: ["embarrassing_impression_fails"],
-  s12: ["dumb_physical_chaos"],
-  s13: ["dumb_physical_chaos"],
-  s15: ["unspoken_sacrifice"],
-  s16: ["chaotic_social_appearance"],
-  s18: ["unspoken_sacrifice"],
-  s20: ["unspoken_sacrifice"],
-  g3: ["protecting_peace_boundaries"],
-  g5: ["pruning_old_traits"],
-  g6: ["hidden_sensitivity", "social_sensitivity", "emotional_vulnerability"],
-  g7: ["protecting_peace_boundaries"],
-  g10: ["social_sensitivity"],
-  g11: ["unspoken_care_needs"],
-  g12: ["pruning_old_traits"],
-  g14: ["social_sensitivity"],
-  g15: ["unspoken_care_needs"],
-  g16: ["disillusioned_life_lessons"],
-  g17: ["impactful_words_on_character"],
-  g20: ["impactful_words_on_character", "emotional_vulnerability"],
-  sp2: ["cynical_modernity"],
-  sp3: ["philosophical_worldviews"],
-  sp4: ["predict_mind_habits"],
-  sp5: ["predict_mind_habits"],
-  sp6: ["human_nature_observation", "philosophical_worldviews"],
-  sp10: ["human_nature_observation"],
-  sp11: ["cynical_modernity", "disillusioned_life_lessons"],
-  sp13: ["debates_and_opinions"],
-  sp19: ["debates_and_opinions"],
-  b1: ["circle_deep_connection"],
-  b3: ["circle_deep_connection"],
-  b4: ["personality_label_award"],
-  b6: ["fame_and_screen_presence"],
-  b8: ["fame_and_screen_presence"],
-  b9: ["personality_label_award"],
-  b10: ["quiet_routine_reset"],
-  b16: ["childish_joy_habits"],
-  b18: ["quiet_routine_reset"]
-};
+const TOTAL_DEMO_QUESTIONS = 25;
 
 // ==========================================
-// 2. DETERMINISTIC ENGINE (PURE LOGIC)
+// 2. ORDERED SESSION BUILDER (NO SHUFFLING)
 // ==========================================
 function getInitialGameState() {
   return {
-    seenCardIds: [],
     viewedCardIds: [],
-    lastSeenSession: {},
-    consecutiveAppeared: {},
-    cooldownUntilSession: {},
-    currentSessionIndex: 0
+    totalCardsViewed: 0
   };
 }
 
-function cloneHistoryState(history) {
-  if (!history) return getInitialGameState();
-  if (typeof structuredClone === "function") {
-    try { return structuredClone(history); } catch (e) {}
-  }
-  return {
-    seenCardIds: Array.isArray(history.seenCardIds) ? [...history.seenCardIds] : [],
-    viewedCardIds: Array.isArray(history.viewedCardIds) ? [...history.viewedCardIds] : [],
-    lastSeenSession: history.lastSeenSession ? { ...history.lastSeenSession } : {},
-    consecutiveAppeared: history.consecutiveAppeared ? { ...history.consecutiveAppeared } : {},
-    cooldownUntilSession: history.cooldownUntilSession ? { ...history.cooldownUntilSession } : {},
-    currentSessionIndex: history.currentSessionIndex || 0,
-    totalCardsViewed: history.totalCardsViewed || 0
-  };
-}
-
-function generateSessionCards(userGameHistory) {
-  const history = cloneHistoryState(userGameHistory);
-  history.currentSessionIndex = (history.currentSessionIndex || 0) + 1;
-  const currentSessionIdx = history.currentSessionIndex;
-
-  history.seenCardIds = history.seenCardIds || [];
-  history.viewedCardIds = history.viewedCardIds || [];
-  history.lastSeenSession = history.lastSeenSession || {};
-  history.consecutiveAppeared = history.consecutiveAppeared || {};
-  history.cooldownUntilSession = history.cooldownUntilSession || {};
-
-  const seenSet = new Set(history.viewedCardIds.length > 0 ? history.viewedCardIds : history.seenCardIds);
-  const sessionUsedTags = new Set();
-
-  for (const cardId in history.cooldownUntilSession) {
-    if (currentSessionIdx >= history.cooldownUntilSession[cardId]) {
-      delete history.cooldownUntilSession[cardId];
-      history.consecutiveAppeared[cardId] = 0;
-    }
-  }
-
-  const generationOrder = ["sunny", "gentle", "bloom", "sprouting", "dew"];
+function buildOrderedSessionLevels() {
   const stageMapKeys = {
     dew: "firstDew",
     sunny: "sunnyPaths",
@@ -262,153 +92,22 @@ function generateSessionCards(userGameHistory) {
     bloom: "fullBloom"
   };
 
-  const targetQuotas = { sunny: 1, gentle: 1, bloom: 2, sprouting: 2, dew: 2 };
-  const slotPatterns = {
-    1: [[1], [2], [3], [4]],
-    2: [[1, 3], [1, 4], [2, 4]]
-  };
-
-  const sessionStages = {
-    dew: new Array(5).fill(null),
-    sunny: new Array(5).fill(null),
-    gentle: new Array(5).fill(null),
-    sprouting: new Array(5).fill(null),
-    bloom: new Array(5).fill(null)
-  };
-
-  const tagLookup = (typeof CARD_TAGS !== "undefined" && CARD_TAGS) ? CARD_TAGS : {};
-  const stagePools = {};
-  for (const stg in stageMapKeys) {
-    const key = stageMapKeys[stg];
-    stagePools[stg] = (typeof QUESTIONS_DATABASE !== "undefined" && QUESTIONS_DATABASE[key]) 
-      ? [...QUESTIONS_DATABASE[key]] 
-      : [];
-  }
-
-  const mechanicCounts = { "WHO SAID THAT": 0, "PREDICT": 0, "MOST LIKELY TO": 0 };
-
-  function pickBestCard(stg, requiredMechanic = null, allowAnyMechanicIfNotFound = false) {
-    const pool = stagePools[stg];
-    if (!pool || pool.length === 0) return null;
-
-    const getCardMechanic = (card) => {
-      if (card.specialMechanic) return card.specialMechanic;
-      if (card.mechanic && card.mechanic !== "NATURAL") return card.mechanic;
-      return "NATURAL";
-    };
-
-    const matchesMechanic = (card, req) => {
-      const m = getCardMechanic(card);
-      if (req === "NATURAL") return m === "NATURAL";
-      if (req) return m === req;
-      return true;
-    };
-
-    const isTagFree = (card) => {
-      const cTags = tagLookup[card.id] || [];
-      return cTags.every(tag => !sessionUsedTags.has(tag));
-    };
-
-    const isInCooldown = (card) => !!history.cooldownUntilSession[card.id];
-
-    let candidates = pool.filter(c => !seenSet.has(c.id) && isTagFree(c) && matchesMechanic(c, requiredMechanic));
-
-    if (candidates.length === 0) {
-      candidates = pool.filter(c => !seenSet.has(c.id) && matchesMechanic(c, requiredMechanic));
-    }
-    if (candidates.length === 0 && allowAnyMechanicIfNotFound && requiredMechanic !== "NATURAL") {
-      candidates = pool.filter(c => !seenSet.has(c.id) && getCardMechanic(c) !== "NATURAL");
-    }
-    if (candidates.length === 0) {
-      candidates = pool.filter(c => !seenSet.has(c.id));
-    }
-    if (candidates.length === 0) {
-      candidates = pool.filter(c => seenSet.has(c.id) && !isInCooldown(c) && isTagFree(c) && matchesMechanic(c, requiredMechanic));
-    }
-    if (candidates.length === 0) {
-      candidates = pool.filter(c => seenSet.has(c.id) && !isInCooldown(c) && matchesMechanic(c, requiredMechanic));
-    }
-    if (candidates.length === 0) {
-      candidates = [...pool];
-    }
-
-    const rawChosen = candidates[Math.floor(Math.random() * candidates.length)];
-    if (!rawChosen) return null;
-
-    const chosen = { ...rawChosen };
-    const cTags = tagLookup[chosen.id] || [];
-    cTags.forEach(tag => sessionUsedTags.add(tag));
-    stagePools[stg] = stagePools[stg].filter(c => c.id !== rawChosen.id);
-
-    return chosen;
-  }
-
-  generationOrder.forEach(stg => {
-    let quota = targetQuotas[stg];
-    let patterns = slotPatterns[quota];
-    let chosenSlots = [...patterns[Math.floor(Math.random() * patterns.length)]];
-
-    for (let i = 0; i < chosenSlots.length; i++) {
-      const slotIdx = chosenSlots[i];
-      let targetMech = null;
-
-      if (stg === "sunny") {
-        targetMech = "WHO SAID THAT";
-      } else if (stg === "gentle") {
-        targetMech = (mechanicCounts["MOST LIKELY TO"] === 0) ? "MOST LIKELY TO" : "WHO SAID THAT";
-      } else {
-        const sortedMechs = Object.keys(mechanicCounts).sort((a, b) => mechanicCounts[a] - mechanicCounts[b]);
-        targetMech = sortedMechs[0] || null;
-      }
-
-      let card = pickBestCard(stg, targetMech, true);
-      const cardMech = card ? (card.specialMechanic || (card.mechanic !== "NATURAL" ? card.mechanic : null)) : null;
-
-      if (card && cardMech) {
-        card.activeMechanic = cardMech;
-        sessionStages[stg][slotIdx] = card;
-        mechanicCounts[cardMech] = (mechanicCounts[cardMech] || 0) + 1;
-      }
-    }
-  });
-
-  const stagesKey = ["dew", "sunny", "gentle", "sprouting", "bloom"];
-  stagesKey.forEach(stg => {
-    for (let slot = 0; slot < 5; slot++) {
-      if (!sessionStages[stg][slot]) {
-        const nCard = pickBestCard(stg, "NATURAL", false);
-        if (nCard) {
-          nCard.activeMechanic = null;
-          sessionStages[stg][slot] = nCard;
-        }
-      }
-    }
-  });
-
-  stagesKey.forEach(stg => {
-    sessionStages[stg].forEach(card => {
-      if (!card) return;
-
-      if (!seenSet.has(card.id)) {
-        history.seenCardIds.push(card.id);
-        seenSet.add(card.id);
-      }
-
-      const lastSession = history.lastSeenSession[card.id] || 0;
-      if (lastSession === currentSessionIdx - 1) {
-        history.consecutiveAppeared[card.id] = (history.consecutiveAppeared[card.id] || 1) + 1;
-      } else {
-        history.consecutiveAppeared[card.id] = 1;
-      }
-      history.lastSeenSession[card.id] = currentSessionIdx;
-
-      if (history.consecutiveAppeared[card.id] >= 2) {
-        history.cooldownUntilSession[card.id] = currentSessionIdx + 2;
-      }
+  const levels = {};
+  Object.keys(stageMapKeys).forEach((stageKey) => {
+    const dbKey = stageMapKeys[stageKey];
+    const sourceList = Array.isArray(QUESTIONS_DATABASE[dbKey]) ? QUESTIONS_DATABASE[dbKey] : [];
+    levels[stageKey] = sourceList.map((card) => {
+      const mech = card.specialMechanic || (card.mechanic && card.mechanic !== "NATURAL" ? card.mechanic : null);
+      return {
+        ...card,
+        activeMechanic: mech,
+        mechanicState: null,
+        assignedTargetPlayer: null
+      };
     });
   });
 
-  return { levels: sessionStages, updatedHistory: history };
+  return levels;
 }
 
 // ==========================================
@@ -419,10 +118,11 @@ const MechanicsManager = {
   currentStep: 0,
   revealIndex: 0,
   _doneTimer: null,
+  _isRevealing: false,
 
   getPlayers() {
-    return (Array.isArray(window.playersList) && window.playersList.length >= 3) 
-      ? window.playersList 
+    return (Array.isArray(window.playersList) && window.playersList.length >= 3)
+      ? window.playersList
       : ["Player 1", "Player 2", "Player 3"];
   },
 
@@ -515,7 +215,7 @@ const MechanicsManager = {
     if (!container || !this.activeCard) return;
     const state = this.activeCard.mechanicState;
     const allPlayers = this.getPlayers();
-    
+
     if (!state.targetPlayer || !allPlayers.includes(state.targetPlayer)) {
       state.targetPlayer = allPlayers[0];
     }
@@ -527,7 +227,6 @@ const MechanicsManager = {
     }
 
     if (this.currentStep === 0) {
-      // 🌟 هنا شاشة THE QUESTION الوحيدة التي بها زر مشاركة في أقصى اليسار
       container.innerHTML = `
         <div class="card-header-row">
           <button class="card-header-btn" onclick="MechanicsManager.cancel()">✕</button>
@@ -546,8 +245,7 @@ const MechanicsManager = {
           <span class="nav-arrow" onclick="MechanicsManager.startInputPass()">&gt;</span>
         </div>
       `;
-    }
-    else if (this.currentStep === 1) {
+    } else if (this.currentStep === 1) {
       const inputPassIndex = this.revealIndex;
       const isTargetTurn = (inputPassIndex >= guessers.length);
       const currentPlayerName = isTargetTurn ? state.targetPlayer : guessers[inputPassIndex];
@@ -557,20 +255,18 @@ const MechanicsManager = {
       const guessPrompts = [
         `Step into ${target}’s brain for a minute 🧠`,
         `Channel ${target}, You’ve got this`,
-        `Think like ${target}, Try not to embarrass yourself😌`,
+        `Think like ${target}, Try not to embarrass yourself 😌`,
         `Become ${target} for a minute. Don’t disappoint us 😌`,
-        `Think like them, Try not to embarrass yourself😌`
+        `Think like them, Try not to embarrass yourself 😌`
       ];
 
       if (!Array.isArray(state.assignedPromptPlayers)) {
         const totalParty = allPlayers.length;
-        let quota = totalParty >= 6 ? 3 : (totalParty >= 4 ? 2 : 1);
-        const shuffledGuessers = [...guessers].sort(() => Math.random() - 0.5);
-        state.assignedPromptPlayers = shuffledGuessers.slice(0, quota);
+        const quota = totalParty >= 6 ? 3 : (totalParty >= 4 ? 2 : 1);
+        state.assignedPromptPlayers = guessers.slice(0, quota);
         state.passPhrases = {};
-        const shuffledPrompts = [...guessPrompts].sort(() => Math.random() - 0.5);
         state.assignedPromptPlayers.forEach((player, idx) => {
-          state.passPhrases[player] = shuffledPrompts[idx % shuffledPrompts.length];
+          state.passPhrases[player] = guessPrompts[idx % guessPrompts.length];
         });
       }
 
@@ -579,7 +275,6 @@ const MechanicsManager = {
         bottomPrompt = state.passPhrases[currentPlayerName] || "";
       }
 
-      // باقي الخطوات بدون زر مشاركة (فراغ متناسق في أقصى اليسار)
       container.innerHTML = `
         <div class="card-header-row">
           <button class="card-header-btn" onclick="MechanicsManager.cancel()">✕</button>
@@ -594,11 +289,11 @@ const MechanicsManager = {
           <div class="predict-subtitle" style="margin-bottom: 8px; font-size: 0.88rem;">
             ${isTargetTurn ? "Type your REAL truth secretly" : `Predict what ${state.targetPlayer} will say`}
           </div>
-          
+
           <textarea id="predict-live-input" class="predict-input" placeholder="${isTargetTurn ? "Your real truth..." : "Your honest prediction..."}">${savedValue}</textarea>
-          
+
           <div id="predict-empty-warn" style="font-size: 0.8rem; font-weight: 700; color: #c93b58; min-height: 18px; margin-top: 2px;"></div>
-          
+
           <div style="font-size: 0.84rem; font-weight: 600; color: #825666; font-style: italic; margin-top: 4px; text-align: center; min-height: 20px;">
             ${bottomPrompt}
           </div>
@@ -609,8 +304,7 @@ const MechanicsManager = {
           <span class="nav-arrow" onclick="MechanicsManager.nextInputPass(${guessers.length})">&gt;</span>
         </div>
       `;
-    }
-    else if (this.currentStep === 2) {
+    } else if (this.currentStep === 2) {
       if (typeof state.revealedCount === "undefined") state.revealedCount = 0;
       const allGuessesRevealed = state.revealedCount >= guessers.length;
 
@@ -637,7 +331,7 @@ const MechanicsManager = {
           <div style="width: 32px;"></div>
         </div>
 
-        <div id="reveal-tap-area" onclick="MechanicsManager.revealNextCard(${guessers.length})" 
+        <div id="reveal-tap-area" onclick="MechanicsManager.revealNextCard(${guessers.length})"
              style="width: 100%; max-height: 62vh; min-height: 220px; overflow-y: auto; padding: 6px 8px; display: flex; flex-direction: column; align-items: center; box-sizing: border-box; cursor: pointer;">
           ${!allGuessesRevealed ? `
             <div style="font-size: 0.75rem; font-weight: 600; color: #a17887; letter-spacing: 0.5px; margin-bottom: 10px; text-transform: uppercase;">
@@ -661,27 +355,10 @@ const MechanicsManager = {
           ` : ""}
         </div>
       `;
-    }
-    else if (this.currentStep === 3) {
+    } else if (this.currentStep === 3) {
       const target = state.targetPlayer;
-
-      const introPhrases = [
-        "And now… the truth 🫢",
-        "Enough guessing, time for the truth 😏",
-        `Okay… what did ${target} actually say? 👀`,
-        "The moment of truth ✨"
-      ];
-
-      const outroPhrases = [
-        "So… did anyone get it right, or are you basically strangers? 👀",
-        "Did you nail it, or completely miss the plot? 😭",
-        "So… psychic, or just confidently wrong? 😌",
-        `Did anyone get ${target} right, or were we all delusional? 👀`,
-        `And the verdict is in, did you know ${target} at all? 😏`
-      ];
-
-      if (!state.truthIntro) state.truthIntro = introPhrases[Math.floor(Math.random() * introPhrases.length)];
-      if (!state.truthOutro) state.truthOutro = outroPhrases[Math.floor(Math.random() * outroPhrases.length)];
+      if (!state.truthIntro) state.truthIntro = "And now… the truth 🫢";
+      if (!state.truthOutro) state.truthOutro = `Did anyone get ${target} right, or were we all delusional? 👀`;
 
       container.innerHTML = `
         <div class="card-header-row">
@@ -728,7 +405,7 @@ const MechanicsManager = {
     if (this._isRevealing) return;
     const state = this.activeCard.mechanicState;
     if (typeof state.revealedCount === "undefined") state.revealedCount = 0;
-    
+
     if (state.revealedCount < totalGuessers) {
       this._isRevealing = true;
       state.revealedCount++;
@@ -807,7 +484,6 @@ const MechanicsManager = {
     const allPlayers = this.getPlayers();
 
     if (this.currentStep === 0) {
-      // 🌟 شاشة THE QUESTION الوحيدة هنا التي بها زر مشاركة
       container.innerHTML = `
         <div class="card-header-row">
           <button class="card-header-btn" onclick="MechanicsManager.cancel()">✕</button>
@@ -826,8 +502,7 @@ const MechanicsManager = {
           <span class="nav-arrow" onclick="MechanicsManager.startWhoSaidInputPass()">&gt;</span>
         </div>
       `;
-    }
-    else if (this.currentStep === 1) {
+    } else if (this.currentStep === 1) {
       const currentPlayerName = allPlayers[this.revealIndex];
       const savedValue = state.answers[currentPlayerName] || "";
 
@@ -841,13 +516,11 @@ const MechanicsManager = {
 
       if (!Array.isArray(state.assignedPromptPlayers)) {
         const totalParty = allPlayers.length;
-        let quota = totalParty >= 6 ? 3 : (totalParty >= 4 ? 2 : 1);
-        const shuffledPlayers = [...allPlayers].sort(() => Math.random() - 0.5);
-        state.assignedPromptPlayers = shuffledPlayers.slice(0, quota);
+        const quota = totalParty >= 6 ? 3 : (totalParty >= 4 ? 2 : 1);
+        state.assignedPromptPlayers = allPlayers.slice(0, quota);
         state.passPhrases = {};
-        const shuffledPrompts = [...secretPrompts].sort(() => Math.random() - 0.5);
         state.assignedPromptPlayers.forEach((player, idx) => {
-          state.passPhrases[player] = shuffledPrompts[idx % shuffledPrompts.length];
+          state.passPhrases[player] = secretPrompts[idx % secretPrompts.length];
         });
       }
 
@@ -870,11 +543,11 @@ const MechanicsManager = {
           <div class="predict-subtitle" style="margin-bottom: 8px; font-size: 0.88rem;">
             Type your answer
           </div>
-          
+
           <textarea id="whosaid-live-input" class="predict-input" placeholder="Your answer...">${savedValue}</textarea>
-          
+
           <div id="whosaid-empty-warn" style="font-size: 0.8rem; font-weight: 700; color: #c93b58; min-height: 18px; margin-top: 2px;"></div>
-          
+
           <div style="font-size: 0.84rem; font-weight: 600; color: #825666; font-style: italic; margin-top: 4px; text-align: center; min-height: 20px;">
             ${bottomPrompt}
           </div>
@@ -885,8 +558,7 @@ const MechanicsManager = {
           <span class="nav-arrow" onclick="MechanicsManager.nextWhoSaidInputPass(${allPlayers.length})">&gt;</span>
         </div>
       `;
-    }
-    else if (this.currentStep === 2) {
+    } else if (this.currentStep === 2) {
       const deck = state.shuffledRevealDeck || [];
       const currentAnswerObj = deck[this.revealIndex];
       const isLastAnswer = this.revealIndex >= deck.length - 1;
@@ -963,17 +635,15 @@ const MechanicsManager = {
     this.activeCard.mechanicState.answers[allPlayers[this.revealIndex]] = val;
 
     if (this.revealIndex >= totalPlayers - 1) {
-      if (!this.activeCard.mechanicState.selectedPlayersToReveal) {
-        this.activeCard.mechanicState.selectedPlayersToReveal = this.getFairWhoSaidSelectedPlayers(allPlayers);
-      }
-      const selected = this.activeCard.mechanicState.selectedPlayersToReveal;
-      
+      const quota = allPlayers.length >= 5 ? 3 : 2;
+      const selected = allPlayers.slice(0, quota);
+
       if (!this.activeCard.mechanicState.shuffledRevealDeck) {
         this.activeCard.mechanicState.shuffledRevealDeck = selected.map(playerName => ({
           author: playerName,
           text: this.activeCard.mechanicState.answers[playerName] || "No answer submitted",
           isUnmasked: false
-        })).sort(() => Math.random() - 0.5);
+        }));
       }
 
       this.currentStep = 2;
@@ -983,33 +653,6 @@ const MechanicsManager = {
     }
 
     this.renderCurrentWhoSaidStep();
-  },
-
-  getFairWhoSaidSelectedPlayers(allPlayers) {
-    const total = allPlayers.length;
-    let quota = total >= 5 ? 3 : 2;
-    let historyCounts = {};
-    try {
-      historyCounts = JSON.parse(localStorage.getItem("alfiria_whosaid_history") || "{}");
-    } catch (e) {
-      historyCounts = {};
-    }
-
-    allPlayers.forEach(p => {
-      if (typeof historyCounts[p] === "undefined") historyCounts[p] = 0;
-    });
-
-    const sortedPlayers = [...allPlayers].sort((a, b) => {
-      const diff = (historyCounts[a] || 0) - (historyCounts[b] || 0);
-      return diff !== 0 ? diff : Math.random() - 0.5;
-    });
-
-    const chosen = sortedPlayers.slice(0, quota);
-    chosen.forEach(p => { historyCounts[p] = (historyCounts[p] || 0) + 1; });
-    try {
-      localStorage.setItem("alfiria_whosaid_history", JSON.stringify(historyCounts));
-    } catch (e) {}
-    return chosen;
   },
 
   prevWhoSaidInputPass(totalPlayers) {
@@ -1050,7 +693,6 @@ const MechanicsManager = {
     }
 
     if (this.currentStep === 0) {
-      // 🌟 شاشة THE QUESTION الوحيدة هنا التي بها زر مشاركة
       container.innerHTML = `
         <div class="card-header-row">
           <button class="card-header-btn" onclick="MechanicsManager.cancel()">✕</button>
@@ -1069,8 +711,7 @@ const MechanicsManager = {
           <span class="nav-arrow" onclick="MechanicsManager.startMostLikelyVoting()">&gt;</span>
         </div>
       `;
-    }
-    else if (this.currentStep === 1) {
+    } else if (this.currentStep === 1) {
       const voterName = allPlayers[this.revealIndex];
       const eligibleNominees = allPlayers.filter(p => p !== voterName);
       const currentVote = state.votes[voterName] || "";
@@ -1088,13 +729,11 @@ const MechanicsManager = {
 
       if (!Array.isArray(state.assignedPromptPlayers)) {
         const totalParty = allPlayers.length;
-        let quota = totalParty >= 6 ? 3 : (totalParty >= 4 ? 2 : 1);
-        const shuffledPlayers = [...allPlayers].sort(() => Math.random() - 0.5);
-        state.assignedPromptPlayers = shuffledPlayers.slice(0, quota);
+        const quota = totalParty >= 6 ? 3 : (totalParty >= 4 ? 2 : 1);
+        state.assignedPromptPlayers = allPlayers.slice(0, quota);
         state.passPhrases = {};
-        const shuffledPrompts = [...sassyPhrases].sort(() => Math.random() - 0.5);
         state.assignedPromptPlayers.forEach((player, idx) => {
-          state.passPhrases[player] = shuffledPrompts[idx % shuffledPrompts.length];
+          state.passPhrases[player] = sassyPhrases[idx % sassyPhrases.length];
         });
       }
 
@@ -1108,9 +747,9 @@ const MechanicsManager = {
         const isOddLast = (totalNominees % 2 !== 0 && index === totalNominees - 1);
 
         return `
-          <button 
+          <button
             type="button"
-            class="nominee-btn ${isSelected ? 'selected' : ''}" 
+            class="nominee-btn ${isSelected ? 'selected' : ''}"
             onclick="MechanicsManager.selectMostLikelyVote('${name.replace(/'/g, "\\'")}')"
             style="
               width: 100%; padding: 9px 8px; border-radius: 10px; font-size: 0.88rem; font-weight: 700; font-family: inherit; cursor: pointer; transition: all 0.2s ease; box-sizing: border-box;
@@ -1140,7 +779,7 @@ const MechanicsManager = {
           <div class="predict-subtitle" style="margin-bottom: 12px; font-size: 0.85rem; color: #825666;">
             Vote for who fits this best
           </div>
-          
+
           <div id="mostlikely-options" style="width: 100%; max-height: 40vh; overflow-y: auto; box-sizing: border-box; padding: 2px 4px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;">
             ${nomineeButtonsHtml}
           </div>
@@ -1157,8 +796,7 @@ const MechanicsManager = {
           <span class="nav-arrow" onclick="MechanicsManager.nextMostLikelyVote(${allPlayers.length})">&gt;</span>
         </div>
       `;
-    }
-    else if (this.currentStep === 2) {
+    } else if (this.currentStep === 2) {
       const voteCounts = {};
       Object.values(state.votes || {}).forEach(candidate => {
         if (candidate) voteCounts[candidate] = (voteCounts[candidate] || 0) + 1;
@@ -1172,34 +810,11 @@ const MechanicsManager = {
       const winners = Object.keys(voteCounts).filter(name => voteCounts[name] === maxVotes);
       const isTie = winners.length > 1;
 
-      const introPhrases = [
-        "And the verdict is in… 🥁",
-        "The moment of truth ✨",
-        "Here’s what the group really thinks 👀",
-        "The council has spoken 📜",
-        "No hiding now… here’s the result 🫢"
-      ];
-
-      const soloOutroPhrases = [
-        "The group has spoken… don’t take it personally 😌",
-        "Well, that wasn't even close 👀",
-        "Wear the title with pride, you earned it 💅",
-        "Nobody is surprised, let’s be honest 😄",
-        "The votes are in, and your reputation precedes you ☺️"
-      ];
-
-      const tieOutroPhrases = [
-        "It’s a tie, guess you’ll have to share the crown 👑",
-        "The group couldn't separate you on this one ⚖️",
-        "Same energy, same wavelength 👀",
-        "Looks like the group sees both of you in this🤷 ",
-        "Guilty in equal measure, don't look at each other 💅"
-      ];
-
-      if (!state.verdictIntro) state.verdictIntro = introPhrases[Math.floor(Math.random() * introPhrases.length)];
+      if (!state.verdictIntro) state.verdictIntro = "And the verdict is in… 🥁";
       if (!state.verdictOutro) {
-        const list = isTie ? tieOutroPhrases : soloOutroPhrases;
-        state.verdictOutro = list[Math.floor(Math.random() * list.length)];
+        state.verdictOutro = isTie
+          ? "It’s a tie, guess you’ll have to share the crown 👑"
+          : "The group has spoken… don’t take it personally 😌";
       }
 
       const winnersDisplayHtml = isTie ? winners.join(", ") : (winners[0] || "No votes recorded");
@@ -1326,8 +941,7 @@ const MechanicsManager = {
 // ==========================================
 const GameStorage = {
   KEYS: {
-    HISTORY: "alfiria_game_history",
-    SESSION: "alfiria_active_session",
+    HISTORY: "alfiria_demo_history",
     PLAYERS: "alfiria_players_list",
     CURRENT_LEVEL: "alfiria_current_level_key",
     HIGHEST_UNLOCKED: "alfiria_highest_unlocked",
@@ -1337,35 +951,20 @@ const GameStorage = {
   getHistory() {
     try {
       const data = localStorage.getItem(this.KEYS.HISTORY);
-      if (!data) return typeof getInitialGameState === "function" ? getInitialGameState() : {};
+      if (!data) return getInitialGameState();
       const parsed = JSON.parse(data);
-      const base = typeof getInitialGameState === "function" ? getInitialGameState() : {};
       return {
-        ...base,
-        ...parsed,
-        viewedCardIds: Array.isArray(parsed.viewedCardIds) ? parsed.viewedCardIds : []
+        viewedCardIds: Array.isArray(parsed.viewedCardIds) ? parsed.viewedCardIds : [],
+        totalCardsViewed: Array.isArray(parsed.viewedCardIds) ? parsed.viewedCardIds.length : 0
       };
     } catch (e) {
-      return typeof getInitialGameState === "function" ? getInitialGameState() : {};
+      return getInitialGameState();
     }
   },
 
   saveHistory(history) {
     try { localStorage.setItem(this.KEYS.HISTORY, JSON.stringify(history)); } catch (e) {}
   },
-
-  getActiveSession() {
-    try {
-      const data = localStorage.getItem(this.KEYS.SESSION);
-      return data ? JSON.parse(data) : null;
-    } catch (e) { return null; }
-  },
-
-  saveActiveSession(session) {
-    try { localStorage.setItem(this.KEYS.SESSION, JSON.stringify(session)); } catch (e) {}
-  },
-
-  clearActiveSession() { localStorage.removeItem(this.KEYS.SESSION); },
 
   getPlayers() {
     try {
@@ -1406,8 +1005,8 @@ const GameStorage = {
   },
 
   clearAll() {
-    localStorage.clear();
-    sessionStorage.clear();
+    Object.values(this.KEYS).forEach(k => localStorage.removeItem(k));
+    localStorage.removeItem("alfiria_whosaid_history");
   }
 };
 
@@ -1415,10 +1014,10 @@ const GameStorage = {
 // 5. CORE CONTROLLER (MAP, CARDS & FLOW)
 // ==========================================
 window.playersList = [];
-let sessionData = null;
+let sessionData = { levels: buildOrderedSessionLevels() };
 let currentLevelKey = GameStorage.getCurrentLevelKey();
 let levelCurrentCard = 0;
-let sessionPlayerQueue = [];
+let playerQueueIndex = 0;
 let isAnimatingCard = false;
 
 const LEVEL_KEYS = ["dew", "sunny", "gentle", "sprouting", "bloom"];
@@ -1426,6 +1025,8 @@ let highestUnlockedIdx = GameStorage.getHighestUnlocked();
 let stageCardPointers = GameStorage.getStagePointers();
 
 function initBlossomIsland() {
+  sessionData = { levels: buildOrderedSessionLevels() };
+
   const savedPlayers = GameStorage.getPlayers();
   if (savedPlayers && Array.isArray(savedPlayers) && savedPlayers.length >= 3) {
     window.playersList = [...savedPlayers];
@@ -1435,15 +1036,8 @@ function initBlossomIsland() {
   }
 
   if (highestUnlockedIdx >= 5) {
-    startNewReplayRound();
-  }
-
-  sessionData = GameStorage.getActiveSession();
-  if (!sessionData) {
-    const savedHistory = GameStorage.getHistory();
-    sessionData = generateSessionCards(savedHistory);
-    GameStorage.saveActiveSession(sessionData);
-    GameStorage.saveHistory(sessionData.updatedHistory || savedHistory);
+    highestUnlockedIdx = 4;
+    GameStorage.saveHighestUnlocked(4);
   }
 
   updateProgressBar();
@@ -1461,17 +1055,10 @@ function updateProgressBar() {
 
   if (!fill || !text) return;
 
-  if (total >= 100) {
-    text.innerText = "∞";
-    text.style.fontSize = "1.2rem";
-    text.style.lineHeight = "1";
-    fill.style.width = "100%";
-    return;
-  }
-
-  const pct = Math.min(100, Math.max(0, total));
+  const pct = Math.min(100, Math.round((total / TOTAL_DEMO_QUESTIONS) * 100));
   text.innerText = `${pct}%`;
   text.style.fontSize = "";
+  text.style.lineHeight = "";
   fill.style.width = `${pct}%`;
 }
 
@@ -1518,12 +1105,12 @@ function closeLevelIntroModal() {
   if (lockModal) lockModal.classList.remove("active");
 }
 
-const levelIntros = {  
-  dew: { visualClass: "card-lvl-dew", description: "Let’s start easy, get comfortable, and discover the little things about each other" },  
-  sunny: { visualClass: "card-lvl-sunny", description: "Now, let’s go beyond preferences and share a few stories along the way" },  
-  gentle: { visualClass: "card-lvl-gentle", description: "A little deeper now — the things you value, feel, and carry with you" },  
-  sprouting: { visualClass: "card-lvl-sprouting", description: "Let’s see how you think, what catches your curiosity, and where your perspectives meet" },  
-  bloom: { visualClass: "card-lvl-bloom", description: "You’ve gotten to know a little , Now let’s see what surprises are still hiding underneath" }  
+const levelIntros = {
+  dew: { visualClass: "card-lvl-dew", description: "Let’s start easy, get comfortable, and discover the little things about each other" },
+  sunny: { visualClass: "card-lvl-sunny", description: "Now, let’s go beyond preferences and share a few stories along the way" },
+  gentle: { visualClass: "card-lvl-gentle", description: "A little deeper now — the things you value, feel, and carry with you" },
+  sprouting: { visualClass: "card-lvl-sprouting", description: "Let’s see how you think, what catches your curiosity, and where your perspectives meet" },
+  bloom: { visualClass: "card-lvl-bloom", description: "You’ve gotten to know a little, Now let’s see what surprises are still hiding underneath" }
 };
 
 function startLevelCards() {
@@ -1562,8 +1149,8 @@ function getCardRenderData(levelKey, cardNum) {
   }
 
   const questionIndex = cardNum - 1;
-  const card = sessionData && sessionData.levels && sessionData.levels[levelKey] 
-    ? sessionData.levels[levelKey][questionIndex] 
+  const card = sessionData && sessionData.levels && sessionData.levels[levelKey]
+    ? sessionData.levels[levelKey][questionIndex]
     : null;
 
   const activeMech = card ? (card.specialMechanic || card.activeMechanic || (card.mechanic !== "NATURAL" ? card.mechanic : null)) : null;
@@ -1585,23 +1172,8 @@ function getCardRenderData(levelKey, cardNum) {
       }
 
       const target = card.mechanicState.targetPlayer;
-      const introHeadlines = [
-        `${target}, you’re in the hot seat 🔥`,
-        `${target}, you’re the main character now ✨`,
-        `${target}, your moment has arrived 😁`,
-        `${target}, you’ve got the spotlight ✨`
-      ];
-
-      const outroPhrases = [
-        "Things are about to get messy 🫢",
-        "Oh, this could get interesting 👀",
-        "Let’s stir the pot a little 😝",
-        "This one might cause some trouble 😈",
-        "Well… this should be fun 👀"
-      ];
-
-      if (!card.mechanicState.selectedIntro) card.mechanicState.selectedIntro = introHeadlines[Math.floor(Math.random() * introHeadlines.length)];
-      if (!card.mechanicState.selectedOutro) card.mechanicState.selectedOutro = outroPhrases[Math.floor(Math.random() * outroPhrases.length)];
+      if (!card.mechanicState.selectedIntro) card.mechanicState.selectedIntro = `${target}, you’re in the hot seat 🔥`;
+      if (!card.mechanicState.selectedOutro) card.mechanicState.selectedOutro = "Things are about to get messy 🫢";
 
       contentHtml = `
         <div class="special-intro-title">${card.mechanicState.selectedIntro}</div>
@@ -1612,18 +1184,11 @@ function getCardRenderData(levelKey, cardNum) {
         </button>
       `;
     } else if (mechType.includes("WHO SAID THAT") || mechType.includes("WHO SAID")) {
-      const whoSaidOutros = [
-        "Time to put those instincts to work 💅",
-        "Trust your gut… maybe 😬",
-        "Time to crack the case 🔎",
-        "Your investigation starts now 🕵️"
-      ];
-
       if (!card.mechanicState) {
         card.mechanicState = { answers: {}, isCompleted: false };
       }
       if (!card.mechanicState.selectedOutro) {
-        card.mechanicState.selectedOutro = whoSaidOutros[Math.floor(Math.random() * whoSaidOutros.length)];
+        card.mechanicState.selectedOutro = "Time to put those instincts to work 💅";
       }
 
       contentHtml = `
@@ -1634,20 +1199,12 @@ function getCardRenderData(levelKey, cardNum) {
           REVEAL THE QUESTION
         </button>
       `;
-
     } else if (mechType.includes("MOST LIKELY")) {
-      const mostLikelyOutros = [
-        "Let’s see where those fingers point 😜",
-        "Well, someone’s getting nominated 😏",
-        "This should reveal a few things 😚",
-        "Choose carefully… or don’t 😏"
-      ];
-
       if (!card.mechanicState) {
         card.mechanicState = { votes: {}, isCompleted: false };
       }
       if (!card.mechanicState.selectedOutro) {
-        card.mechanicState.selectedOutro = mostLikelyOutros[Math.floor(Math.random() * mostLikelyOutros.length)];
+        card.mechanicState.selectedOutro = "Let’s see where those fingers point 😜";
       }
 
       contentHtml = `
@@ -1658,7 +1215,6 @@ function getCardRenderData(levelKey, cardNum) {
           REVEAL THE QUESTION
         </button>
       `;
-
     }
   } else {
     contentHtml = `<div style="margin: auto 0; padding: 10px;">${card ? card.text : ""}</div>`;
@@ -1753,8 +1309,10 @@ function launchSpecialMechanic(cardIndex) {
 
 function nextCard() {
   if (isAnimatingCard) return;
-  
-  if (levelCurrentCard < 5) {
+
+  const stageCardsCount = sessionData?.levels?.[currentLevelKey]?.length || 5;
+
+  if (levelCurrentCard < stageCardsCount) {
     isAnimatingCard = true;
     levelCurrentCard++;
     saveStageProgress(currentLevelKey, levelCurrentCard);
@@ -1818,19 +1376,13 @@ function markStageCompleted() {
   }
 
   if (currentLevelKey === "bloom") {
-    highestUnlockedIdx = 5;
-    GameStorage.saveHighestUnlocked(5);
+    highestUnlockedIdx = 4;
+    GameStorage.saveHighestUnlocked(4);
     updateNodeStatuses();
 
     const history = GameStorage.getHistory();
-    const total = history.viewedCardIds ? history.viewedCardIds.length : (history.totalCardsViewed || 0);
-    const reachedInfinity = localStorage.getItem("alfiria_endless_infinity_reached") === "true";
-
-    if (reachedInfinity) {
-      setTimeout(() => { startNewReplayRound(); }, 400);
-    } else {
-      setTimeout(() => { triggerBloomCompletion(total); }, 400);
-    }
+    const total = history.viewedCardIds ? history.viewedCardIds.length : 0;
+    setTimeout(() => { triggerBloomCompletion(total); }, 350);
   }
 }
 
@@ -1842,27 +1394,13 @@ function triggerBloomCompletion(total) {
 
   if (!modal || !textEl) return;
 
-  let isFinalMilestone = total >= 100;
-  if (isFinalMilestone) {
-    localStorage.setItem("alfiria_endless_infinity_reached", "true");
-  }
-
-  let title = "";
-  let body = "";
-
-  if (isFinalMilestone) {
-    title = "You’ve reached full bloom 🌸";
-    body = "You’ve made it through every chapter of Blossom Island, but there’s always room for another conversation";
-  } else if (total >= 75) {  
-    title = "You’re getting closer 🌸 ";
-    body = "You’ve come a long way together, and there’s only one more chapter before the journey reaches its final bloom";
-  } else if (total >= 50) {  
-    title = "HALFWAY THROUGH 🌸";
-    body = "You’re getting more comfortable, sharing more, and discovering sides of each other you may not have seen before";
-  } else {
-    title = "You’re just getting started 🌸";
-    body = "The conversation is beginning to open up and there’s still plenty more to discover about each other";
-  }
+  const isCompletedAll = total >= TOTAL_DEMO_QUESTIONS;
+  const title = isCompletedAll
+    ? "Demo Completed 🌸"
+    : "Chapter Complete 🌸";
+  const body = isCompletedAll
+    ? "You’ve experienced all 25 demo questions across Blossom Island. Replay anytime or head back to the map."
+    : "You’ve finished this chapter. Continue exploring the remaining stages or replay from the start.";
 
   if (titleEl) {
     titleEl.innerText = title;
@@ -1875,7 +1413,7 @@ function triggerBloomCompletion(total) {
   if (actionsContainer) {
     actionsContainer.innerHTML = `
       <button class="stone-btn" id="completion-continue-btn">
-        ${isFinalMilestone ? "ENTER ENDLESS" : "CONTINUE"}
+        REPLAY DEMO
       </button>
       <button class="exit-btn" id="completion-exit-btn">
         EXIT
@@ -1888,7 +1426,7 @@ function triggerBloomCompletion(total) {
     };
 
     document.getElementById("completion-exit-btn").onclick = () => {
-      startNewReplayRound();
+      modal.classList.remove("active");
       window.location.href = "index.html?from=game";
     };
   }
@@ -1904,17 +1442,14 @@ function startNewReplayRound() {
   highestUnlockedIdx = 0;
   currentLevelKey = "dew";
   stageCardPointers = { dew: 0, sunny: 0, gentle: 0, sprouting: 0, bloom: 0 };
+  sessionData = { levels: buildOrderedSessionLevels() };
 
   GameStorage.saveHighestUnlocked(0);
   GameStorage.saveCurrentLevelKey("dew");
   GameStorage.saveStagePointers(stageCardPointers);
-  GameStorage.clearActiveSession();
+  GameStorage.saveHistory(getInitialGameState());
 
-  const history = GameStorage.getHistory();
-  sessionData = generateSessionCards(history);
-  GameStorage.saveActiveSession(sessionData);
-  GameStorage.saveHistory(sessionData.updatedHistory || history);
-
+  updateProgressBar();
   updateNodeStatuses();
 }
 
@@ -1922,18 +1457,15 @@ function startNewReplayRound() {
 // 6. PLAYERS & QUEUE
 // ==========================================
 function initPlayerQueue() {
-  sessionPlayerQueue = [...window.playersList];
-  for (let i = sessionPlayerQueue.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [sessionPlayerQueue[i], sessionPlayerQueue[j]] = [sessionPlayerQueue[j], sessionPlayerQueue[i]];
-  }
+  playerQueueIndex = 0;
 }
 
 function getNextFairPlayer() {
-  if (!sessionPlayerQueue || sessionPlayerQueue.length === 0) {
-    initPlayerQueue();
-  }
-  return sessionPlayerQueue.shift() || (window.playersList[0] || "Player");
+  const list = window.playersList || [];
+  if (list.length === 0) return "Player";
+  const chosen = list[playerQueueIndex % list.length];
+  playerQueueIndex++;
+  return chosen;
 }
 
 function openPlayersModal(isMandatory = false) {
@@ -1987,11 +1519,11 @@ function renderPlayerInputs() {
   window.playersList.forEach((name, idx) => {
     container.innerHTML += `
       <div class="player-row">
-        <input 
-          type="text" 
-          class="player-input" 
-          value="${name}" 
-          placeholder="Player ${idx + 1}" 
+        <input
+          type="text"
+          class="player-input"
+          value="${name}"
+          placeholder="Player ${idx + 1}"
           oninput="updatePlayerName(${idx}, this.value)">
       </div>
     `;
@@ -2068,13 +1600,12 @@ function savePlayersAndContinue() {
         });
       }
     });
-    GameStorage.saveActiveSession(sessionData);
   }
 
   if (typeof renderCard === "function") {
     renderCard(false);
   }
-  
+
   const modal = document.getElementById("players-modal");
   if (modal) modal.classList.remove("active");
 }
@@ -2124,35 +1655,35 @@ function returnToWorldMap() {
 }
 
 // ==========================================
-// 8. VISUAL EFFECTS & TIKTOK-STYLE SHARE (تم التعديل بالرسم المباشر للكارت الكريمي حصرياً لـ The Question)
+// 8. VISUAL EFFECTS & SHARE
 // ==========================================
-function triggerSparkles() {  
+function triggerSparkles() {
   const symbols = ["✨", "🌸", "⭐"];
-  const screenWidth = window.innerWidth;  
-  const screenHeight = window.innerHeight;  
+  const screenWidth = window.innerWidth;
+  const screenHeight = window.innerHeight;
 
-  for (let i = 0; i < 35; i++) {  
-    const sparkle = document.createElement('div');  
-    sparkle.className = 'magic-sparkle';  
-    sparkle.innerText = symbols[Math.floor(Math.random() * symbols.length)];  
-      
-    const startX = Math.random() * screenWidth;  
-    const startY = Math.random() * screenHeight;  
-    sparkle.style.left = `${startX}px`;  
-    sparkle.style.top = `${startY}px`;  
+  for (let i = 0; i < 35; i++) {
+    const sparkle = document.createElement('div');
+    sparkle.className = 'magic-sparkle';
+    sparkle.innerText = symbols[Math.floor(Math.random() * symbols.length)];
 
-    const angle = Math.random() * Math.PI * 2;  
-    const distance = 30 + Math.random() * 50;  
-    const tx = Math.cos(angle) * distance;  
-    const ty = Math.sin(angle) * distance;  
+    const startX = Math.random() * screenWidth;
+    const startY = Math.random() * screenHeight;
+    sparkle.style.left = `${startX}px`;
+    sparkle.style.top = `${startY}px`;
 
-    sparkle.style.setProperty('--tx', `${tx}px`);  
-    sparkle.style.setProperty('--ty', `${ty}px`);  
-    sparkle.style.color = '#fff3c2';  
+    const angle = Math.random() * Math.PI * 2;
+    const distance = 30 + Math.random() * 50;
+    const tx = Math.cos(angle) * distance;
+    const ty = Math.sin(angle) * distance;
 
-    document.body.appendChild(sparkle);  
-    setTimeout(() => sparkle.remove(), 1000);  
-  }  
+    sparkle.style.setProperty('--tx', `${tx}px`);
+    sparkle.style.setProperty('--ty', `${ty}px`);
+    sparkle.style.color = '#fff3c2';
+
+    document.body.appendChild(sparkle);
+    setTimeout(() => sparkle.remove(), 1000);
+  }
 }
 
 function createConfetti() {
@@ -2205,14 +1736,10 @@ async function shareCardImage() {
     const gameUrl = "https://alfiriacardgame.vercel.app";
     const shareText = `Play Alfiria: \n${gameUrl}`;
 
-    // التحقق هل نحن في شاشة THE QUESTION (الخطوة 0 من الماكنزم أو الكرت العادي)
     const predictModalEl = document.getElementById("predict-modal");
-    const predictContentEl = document.getElementById("predict-content");
     const isPredictActive = predictModalEl && predictModalEl.classList.contains("active");
-
     const isTheQuestionScreen = isPredictActive && MechanicsManager.currentStep === 0;
 
-    // 1. إنشاء Canvas بمقاسات الستوري القياسية (1080x1920)
     const canvas = document.createElement("canvas");
     canvas.width = 1080;
     canvas.height = 1920;
@@ -2220,7 +1747,6 @@ async function shareCardImage() {
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = "high";
 
-    // 2. رسم خلفية خريطة الجزيرة الأصلية
     const mapImgSrc = "https://res.cloudinary.com/qc0aowwf/image/upload/f_auto,q_auto,w_1600/v1786495008/high_quality_2K_202608120102_1_1.jpg";
     const bgImg = await new Promise((resolve) => {
       const img = new Image();
@@ -2251,12 +1777,8 @@ async function shareCardImage() {
       ctx.fillRect(0, 0, 1080, 1920);
     }
 
-    
-
     if (isTheQuestionScreen) {
-      // 🌟 رسم الكارت الكريمي هندسياً مباشرة لضمان الشكل والأبعاد واللون الدقيق F4ECDD وبدون أزرار
-      let questionText = MechanicsManager.activeCard?.text || "What’s a simple pleasure in life that you think people don’t appreciate enough?";
-
+      const questionText = MechanicsManager.activeCard?.text || "What’s a simple pleasure in life that you think people don’t appreciate enough?";
       const cardW = 880;
       const cardH = 550;
       const cardX = (1080 - cardW) / 2;
@@ -2266,8 +1788,7 @@ async function shareCardImage() {
       ctx.shadowColor = "rgba(0, 0, 0, 0.45)";
       ctx.shadowBlur = 35;
       ctx.shadowOffsetY = 15;
-      
-      ctx.fillStyle = "#F4ECDD"; // اللون الكريمي المطلوب
+      ctx.fillStyle = "#F4ECDD";
       ctx.strokeStyle = "rgba(130, 86, 102, 0.25)";
       ctx.lineWidth = 2;
 
@@ -2277,7 +1798,6 @@ async function shareCardImage() {
       ctx.stroke();
       ctx.restore();
 
-      // كتابة السؤال في المنتصف
       ctx.fillStyle = "#2b1810";
       ctx.font = "italic 40px 'Playfair Display', serif, Georgia";
       ctx.textAlign = "center";
@@ -2285,11 +1805,11 @@ async function shareCardImage() {
 
       const words = questionText.split(' ');
       let line = '';
-      let lines = [];
+      const lines = [];
       const maxWidth = cardW - 120;
 
       for (let n = 0; n < words.length; n++) {
-        let testLine = line + words[n] + ' ';
+        const testLine = line + words[n] + ' ';
         if (ctx.measureText(testLine).width > maxWidth && n > 0) {
           lines.push(line);
           line = words[n] + ' ';
@@ -2307,10 +1827,8 @@ async function shareCardImage() {
         ctx.fillText(lines[k], cardX + (cardW / 2), startY + (lineHeight / 2));
         startY += lineHeight;
       }
-
-    } else {
-      // الحالة العادية (للكروت العادية)
-      let targetElement = document.getElementById("active-card") || document.querySelector(".game-card");
+    } else if (typeof html2canvas === "function") {
+      const targetElement = document.getElementById("active-card") || document.querySelector(".game-card");
       if (!targetElement) {
         fallbackCopy();
         return;
@@ -2323,12 +1841,10 @@ async function shareCardImage() {
         logging: false,
         onclone: (clonedDoc) => {
           const closeBtns = clonedDoc.querySelectorAll('.card-header-btn, button[title="Share"], .modal-close-corner-btn');
-          closeBtns.forEach(btn => btn.style.display = 'none');
+          closeBtns.forEach(btn => { btn.style.display = 'none'; });
 
           const badgesToHide = clonedDoc.querySelectorAll('.special-card-badge, .predict-badge, .card-mechanic-badge');
-          badgesToHide.forEach(badge => {
-            badge.style.display = 'none';
-          });
+          badgesToHide.forEach(badge => { badge.style.display = 'none'; });
 
           const cardBox = clonedDoc.querySelector('.game-card, div[style*="background"]');
           if (cardBox) {
@@ -2348,9 +1864,11 @@ async function shareCardImage() {
       ctx.shadowOffsetY = 15;
       ctx.drawImage(elementCanvas, cardX, cardY, cardW, cardH);
       ctx.restore();
+    } else {
+      fallbackCopy();
+      return;
     }
 
-    // 3. مشاركة الصورة النهائية
     await new Promise((resolve) => {
       canvas.toBlob(async (blob) => {
         if (!blob) {
@@ -2377,11 +1895,9 @@ async function shareCardImage() {
         resolve();
       }, "image/png");
     });
-
   } catch (err) {
     fallbackCopy();
   } finally {
-    // 🔥 ضمان مطلق لفك القفل فوراً دون أي تعليق
     isShareCardInProgress = false;
   }
 }
@@ -2406,4 +1922,4 @@ window.addEventListener("DOMContentLoaded", () => {
   if (document.getElementById("blossom-map-img")) {
     initBlossomIsland();
   }
-});""
+});
