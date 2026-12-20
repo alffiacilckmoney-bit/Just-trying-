@@ -39,35 +39,35 @@ const QUESTIONS_DATABASE = {
     { id: "d2", mechanic: "NATURAL", text: "What’s a trend or aesthetic that everyone seems to love, but secretly gives you an immediate 'ick'?" },
     { id: "d3", mechanic: "NATURAL", text: "What’s the most dramatic change you’ve ever made to your appearance on impulse?" },
     { id: "d4", mechanic: "NATURAL", text: "What’s a simple pleasure in life that you think people don’t appreciate enough?" },
-    { id: "d5", specialMechanic: "WHO SAID THAT", text: "What’s a secret ambition you had as a teenager that makes you cringe and laugh about it now?" }
+    { id: "d5", specialMechanic: "MOST LIKELY TO", text: "Who here seems like they’d have the most eclectic or unexpected playlist on their phone?" }
   ],
   sunnyPaths: [
     { id: "s1", mechanic: "NATURAL", text: "What’s a time you misjudged a situation or person at first, only to be proven wrong?" },
-    { id: "s2", mechanic: "NATURAL", text: "What’s a time you pretended to be an expert on something you knew zero about, and then someone called your bluff in front of everyone?" },
+    { id: "s2", mechanic: "NATURAL", text: "What is a dumb prank you played on a sibling or family member that went way too far and turned into an accidental crisis?" },
     { id: "s3", mechanic: "NATURAL", text: "What’s a time you tried to impress someone and failed in the most spectacular, unforgettable way?" },
-    { id: "s4", mechanic: "NATURAL", text: "What’s a time you met someone’s friends or family and managed to make a completely chaotic first impression?" },
+    { id: "s4", mechanic: "NATURAL", text: "What’s a time you accidentally spoiled a surprise party, gift, or secret way before you were supposed to?" },
     { id: "s5", mechanic: "NATURAL", text: "What’s a time a friend stepped up for you without you having to ask, simply because they knew you were struggling?" }
   ],
   gentleBreeze: [
     { id: "g1", mechanic: "NATURAL", text: "What’s a skill you admire in others that you wish came more naturally to you?" },
-    { id: "g2", mechanic: "NATURAL", text: "What’s a boundary or rule you set for yourself that significantly improved your peace of mind?" },
+    { id: "g2", mechanic: "WHO SAID THAT", text: "What’s something you’re more sensitive to than people might expect?" },
     { id: "g3", mechanic: "NATURAL", text: "Looking back at who you were a few years ago, what’s one mindset or habit you’re genuinely proud to have outgrown?" },
-    { id: "g4", specialMechanic: "MOST LIKELY TO", text: "Who here seems like the best person to go to when you need to sort through confusing, messy feelings without being judged?" },
-    { id: "g5", mechanic: "NATURAL", text: "What is a compliment someone gave you years ago about your character that quietly shaped how you see yourself today?" }
+    { id: "g4", mechanic: "NATURAL", text: "What is a compliment someone gave you years ago about your character that quietly shaped how you see yourself today?" },
+    { id: "g5", specialMechanic: "MOST LIKELY TO", text: "Who here seems like the best person to go to when you need to sort through confusing, messy feelings without being judged?" }
   ],
   sproutingIdeas: [
-    { id: "sp1", mechanic: "NATURAL", text: "If you could run one experiment on society just to see what would happen, what would you test?" },
+    { id: "sp1", mechanic: "NATURAL", text: "What is an illusion about adulthood that you watched everyone around you fall for, which you actively chose to opt out of?" },
     { id: "sp2", mechanic: "NATURAL", text: "What’s something about human behavior that you’ve always found a little strange or fascinating?" },
-    { id: "sp3", mechanic: "NATURAL", text: "What makes a conversation instantly interesting to you?" },
+    { id: "sp3", mechanic: "NATURAL", text: "What’s a concept or idea you’ve learned recently that totally shifted how you view daily interactions?" },
     { id: "sp4", mechanic: "NATURAL", text: "What’s a subtle sign you pick up on that immediately tells you someone is genuinely intelligent, beyond just having high grades or knowledge?" },
-    { id: "sp5", specialMechanic: "MOST LIKELY TO", text: "Who here seems like they have the most unconventional, outside-the-box perspective on everyday situations?" }
+    { id: "sp5", specialMechanic: "MOST LIKELY TO", text: "Who here seems like they have the most unconventional, outside-the-box perspective?" }
   ],
   fullBloom: [
-    { id: "b4", mechanic: "NATURAL", text: "What’s a snack combination you love that you know for a fact everyone else would find completely unhinged?" },
-    { id: "b2", specialMechanic: "PREDICT", text: "If this person had to plan a cozy evening for a friend, what do you think they'd include?" },
-    { id: "b5", mechanic: "NATURAL", text: "What’s a completely unhinged rumor you could start about yourself that would somehow sound believable to people who know you?" },
-    { id: "b1", specialMechanic: "PREDICT", text: "If this person opened a little café, what kind of atmosphere do you think it would have?" },
-    { id: "b3", mechanic: "NATURAL", text: "What is a genuine compliment you secretly wanted to give someone in this circle tonight?" }
+    { id: "b1", mechanic: "NATURAL", text: "What’s a snack combination you love that you know for a fact everyone else would find completely unhinged?" },
+    { id: "b2", mechanic: "NATURAL", text: "What is a physical place you visited once that felt weirdly like 'home' the second you stepped into it?" },
+    { id: "b3", mechanic: "NATURAL", text: "What’s a completely unhinged rumor you could start about yourself that would somehow sound believable to people who know you?" },
+    { id: "b4", mechanic: "NATURAL", text: "If you had a completely free Sunday with zero obligations and nowhere to be, what does your ideal schedule actually look like?" },
+    { id: "b5", mechanic: "PREDICT", text: "If this person opened a little café, what kind of atmosphere do you think it would have?" }
   ]
 };
 
@@ -568,7 +568,9 @@ const MechanicsManager = {
       container.innerHTML = `
         <div class="card-header-row">
           <button class="card-header-btn" onclick="MechanicsManager.cancel()">✕</button>
-          <div class="card-header-center"></div>
+          <div class="card-header-center">
+            <span class="predict-badge">${this.revealIndex + 1} / ${deck.length}</span>
+          </div>
           <div style="width: 32px;"></div>
         </div>
 
@@ -635,11 +637,14 @@ const MechanicsManager = {
     this.activeCard.mechanicState.answers[allPlayers[this.revealIndex]] = val;
 
     if (this.revealIndex >= totalPlayers - 1) {
-      const quota = allPlayers.length >= 5 ? 3 : 2;
-      const selected = allPlayers.slice(0, quota);
-
       if (!this.activeCard.mechanicState.shuffledRevealDeck) {
-        this.activeCard.mechanicState.shuffledRevealDeck = selected.map(playerName => ({
+        const shuffledPlayers = allPlayers.slice();
+        for (let i = shuffledPlayers.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [shuffledPlayers[i], shuffledPlayers[j]] = [shuffledPlayers[j], shuffledPlayers[i]];
+        }
+
+        this.activeCard.mechanicState.shuffledRevealDeck = shuffledPlayers.map(playerName => ({
           author: playerName,
           text: this.activeCard.mechanicState.answers[playerName] || "No answer submitted",
           isUnmasked: false
@@ -713,7 +718,7 @@ const MechanicsManager = {
       `;
     } else if (this.currentStep === 1) {
       const voterName = allPlayers[this.revealIndex];
-      const eligibleNominees = allPlayers.filter(p => p !== voterName);
+      const eligibleNominees = allPlayers;
       const currentVote = state.votes[voterName] || "";
       const totalNominees = eligibleNominees.length;
 
