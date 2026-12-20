@@ -45,7 +45,7 @@ const QUESTIONS_DATABASE = {
     { id: "s1", mechanic: "NATURAL", text: "What’s a time you misjudged a situation or person at first, only to be proven wrong?" },
     { id: "s2", mechanic: "NATURAL", text: "What is a dumb prank you played on a sibling or family member that went way too far and turned into an accidental crisis?" },
     { id: "s3", mechanic: "NATURAL", text: "What’s a time you tried to impress someone and failed in the most spectacular, unforgettable way?" },
-    { id: "s4", mechanic: "NATURAL", text: "What’s a time you accidentally spoiled a surprise party, gift, or secret way before you were supposed to?" },
+    { id: "s4", mechanic: "NATURAL", text: "What’s a time you accidentally spoiled a surprise party, gift, or a secret ?" },
     { id: "s5", mechanic: "NATURAL", text: "What’s a time a friend stepped up for you without you having to ask, simply because they knew you were struggling?" }
   ],
   gentleBreeze: [
